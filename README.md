@@ -1,0 +1,2 @@
+# CalDAV-Google-TaskSyncService
+CalDAVおよびGoogleタスクの非破壊同期サービス
